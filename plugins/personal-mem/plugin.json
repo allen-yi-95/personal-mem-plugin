@@ -5,10 +5,10 @@
   "description": "Local personal memory for notes, preferences, decisions and weekly reviews.",
   "author": {
     "name": "Jiayi Liao",
-    "url": "https://github.com/Jiayi-Liao"
+    "url": "https://github.com/allen-yi-95"
   },
-  "homepage": "https://jiayi-liao.github.io/personal-mem-plugin/",
-  "repository": "https://github.com/Jiayi-Liao/personal-mem-plugin",
+  "homepage": "https://allen-yi-95.github.io/personal-mem-plugin/",
+  "repository": "https://github.com/allen-yi-95/personal-mem-plugin",
   "license": "MIT",
   "keywords": ["memory", "notes", "personal-agent", "productivity"],
   "extensions": {

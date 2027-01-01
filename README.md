@@ -2,7 +2,7 @@
 
 Local, inspectable memory for Codex. Personal Mem lets your desktop agent remember notes, decisions, preferences, and weekly reviews across conversations—using ordinary files you own.
 
-[Read the guide](https://jiayi-liao.github.io/personal-mem-plugin/) · [Report an issue](https://github.com/Jiayi-Liao/personal-mem-plugin/issues)
+[Read the guide](https://allen-yi-95.github.io/personal-mem-plugin/) · [Report an issue](https://github.com/allen-yi-95/personal-mem-plugin/issues)
 
 ## How it works
 
@@ -31,7 +31,7 @@ It does not automatically read every past chat, run while Codex is closed, synch
 Requirements: Codex with plugin support and Python 3.9 or newer.
 
 ```sh
-codex plugin marketplace add Jiayi-Liao/personal-mem-plugin
+codex plugin marketplace add allen-yi-95/personal-mem-plugin
 codex plugin add personal-mem@personal-mem-local
 ```
 
@@ -105,7 +105,7 @@ Do not place credentials or secrets in memory unless you intentionally want them
 Clone the repository and install the local marketplace:
 
 ```sh
-git clone https://github.com/Jiayi-Liao/personal-mem-plugin.git
+git clone https://github.com/allen-yi-95/personal-mem-plugin.git
 cd personal-mem-plugin
 python3 scripts/install.py
 ```
